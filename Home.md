@@ -1,6 +1,6 @@
-ここは古い情報の可能性があるので最新は
-https://github.com/ia-cloud/ia-cloud-Node-Red-HandsOn/README.md
-を御覧ください。
+ここは古い情報の可能性があるので最新は  
+https://github.com/ia-cloud/ia-cloud-Node-Red-HandsOn/blob/master/README.md  
+を御覧ください。  
 
 
 Welcome to the ia-cloud-Node-Red-HandsOn wiki!
